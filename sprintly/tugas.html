@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tugas - Sprintly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app-container">
+    <aside class="desktop-sidebar">
+      <div class="sidebar-brand brand">
+        <div class="brand-avatar">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=100&auto=format&fit=crop&q=80" alt="Sprintly Avatar" />
+        </div>
+        <span class="brand-name">Sprintly</span>
+      </div>
+      <nav class="sidebar-nav">
+        <button class="sidebar-item" onclick="location.href='index.html'"><i data-lucide="home"></i><span>Dashboard</span></button>
+        <button class="sidebar-item active" onclick="location.href='tugas.html'"><i data-lucide="check-square"></i><span>Tugas</span></button>
+        <button class="sidebar-item" onclick="location.href='fokus.html'"><i data-lucide="disc"></i><span>Fokus</span></button>
+        <button class="sidebar-item" onclick="location.href='statistik.html'"><i data-lucide="bar-chart-2"></i><span>Statistik</span></button>
+        <button class="sidebar-item" onclick="location.href='pengaturan.html'"><i data-lucide="settings"></i><span>Pengaturan</span></button>
+      </nav>
+    </aside>
+
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-avatar">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=100&auto=format&fit=crop&q=80" alt="Sprintly Avatar" />
+        </div>
+        <span class="brand-name">Sprintly</span>
+      </div>
+    </header>
+
+    <div class="main-content-area">
+      <main class="page-view">
+        <div class="page-header-row">
+          <div class="page-intro">
+            <h2>Tugas</h2>
+            <p>Catat, urutkan, dan selesaikan satu per satu.</p>
+          </div>
+        </div>
+
+        <div class="card form-card">
+          <input type="text" id="input-task-title" class="input-field" placeholder="Judul tugas baru" />
+          <div class="form-row-2">
+            <input type="text" id="input-task-subject" class="input-field" placeholder="Mata pelajaran" />
+            <input type="date" id="input-task-date" class="input-field" value="2026-12-10" />
+          </div>
+          <div class="form-row-2">
+            <select id="input-task-priority" class="input-field">
+              <option value="Tinggi">Tinggi</option>
+              <option value="Sedang" selected>Sedang</option>
+              <option value="Rendah">Rendah</option>
+            </select>
+            <button id="btn-add-task" class="btn-primary">Tambah</button>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="pill active" data-filter="semua">Semua</button>
+            <button class="pill" data-filter="aktif">Aktif</button>
+            <button class="pill" data-filter="selesai">Selesai</button>
+          </div>
+          <span class="link-btn-muted">Lihat semua →</span>
+        </div>
+
+        <div class="card list-card">
+          <div id="full-task-list" class="task-list"></div>
+        </div>
+      </main>
+    </div>
+
+    <div class="floating-mascot" title="Semangat belajar!">
+      <svg class="mascot-svg" viewBox="0 0 56 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="7" y="4" width="44" height="36" rx="3.5" fill="#5438DC" />
+        <rect x="10.5" y="4" width="40.5" height="36" rx="3.5" fill="#684CF0" />
+        <rect x="14.5" y="8" width="32.5" height="28" rx="2.5" fill="#FFFFFF" />
+        <circle cx="25.5" cy="19.5" r="3" fill="#1E1B39" />
+        <circle cx="36.5" cy="19.5" r="3" fill="#1E1B39" />
+        <ellipse cx="20.5" cy="24" rx="2.3" ry="1.6" fill="#FF8FA3" />
+        <ellipse cx="41.5" cy="24" rx="2.3" ry="1.6" fill="#FF8FA3" />
+        <path d="M28.5 23.5C29.5 25.2 32.5 25.2 33.5 23.5" stroke="#1E1B39" stroke-width="2" stroke-linecap="round" />
+        <rect x="4" y="33" width="5" height="9" rx="2" fill="#FDE68A" />
+      </svg>
+    </div>
+
+    <nav class="bottom-nav">
+      <button class="nav-item" onclick="location.href='index.html'"><div class="nav-icon-wrap"><i data-lucide="home"></i></div><span>Dashboard</span></button>
+      <button class="nav-item active" onclick="location.href='tugas.html'"><div class="nav-icon-wrap"><i data-lucide="check-square"></i></div><span>Tugas</span></button>
+      <button class="nav-item" onclick="location.href='fokus.html'"><div class="nav-icon-wrap"><i data-lucide="disc"></i></div><span>Fokus</span></button>
+      <button class="nav-item" onclick="location.href='statistik.html'"><div class="nav-icon-wrap"><i data-lucide="bar-chart-2"></i></div><span>Statistik</span></button>
+      <button class="nav-item" onclick="location.href='pengaturan.html'"><div class="nav-icon-wrap"><i data-lucide="settings"></i></div><span>Pengaturan</span></button>
+    </nav>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
